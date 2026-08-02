@@ -1,0 +1,54 @@
+WALMART BLACK FRIDAY CUSTOMER PURCHASE ANALYSIS
+===============================================
+
+Project Summary
+---------------
+This project analyzes Walmart's Black Friday transaction data to understand how customer demographics influence purchase behavior. Using Exploratory Data Analysis (EDA), the Central Limit Theorem (CLT), and confidence intervals, the study evaluates whether gender, age, and marital status significantly impact purchase amounts and identifies the most effective customer segmentation variables for targeted marketing.
+
+Key Findings
+------------
+
+1. Data Quality
+- The dataset contains 550,068 transaction records with no missing values or duplicate entries.
+- High purchase values represent genuine premium transactions and were retained for analysis rather than treated as errors.
+
+2. Gender Analysis
+- Male customers have a higher average purchase amount (₹9,437) compared to female customers (₹8,734).
+- The average difference is approximately ₹703 per transaction.
+- Confidence intervals remain completely separated across 90%, 95%, and 99% confidence levels, indicating a statistically significant difference.
+
+3. Age Group Analysis
+- Purchase value generally increases with age.
+- Customers aged 51+ record the highest average transaction value.
+- Age provides meaningful customer segmentation, although adjacent age groups show some overlap.
+
+4. Marital Status Analysis
+- Married and unmarried customers have nearly identical average purchase values.
+- Confidence intervals overlap substantially, suggesting marital status has minimal influence on transaction value.
+
+5. Central Limit Theorem
+- Sampling experiments demonstrate that larger sample sizes produce more stable sampling distributions.
+- The simulation validates the application of confidence intervals for estimating population purchase behavior.
+
+6. Customer Segmentation
+- Gender is the strongest predictor of purchase value.
+- Age serves as a useful secondary segmentation variable.
+- Marital status contributes very little to differentiating customer spending patterns.
+
+Business Recommendations
+------------------------
+
+• Prioritize gender-based marketing campaigns, as gender shows the strongest separation in purchase behavior.
+
+• Develop premium campaigns targeting customers aged 51+, who consistently record the highest average purchase values.
+
+• Increase female customer purchase value through personalized bundles, loyalty rewards, and spend-based promotional offers.
+
+• Avoid investing significant resources into marketing strategies based solely on marital status.
+
+• Validate future promotional strategies through controlled A/B testing before large-scale implementation.
+
+Conclusion
+----------
+
+The analysis demonstrates that gender and age are meaningful indicators of customer spending behavior during Walmart's Black Friday sales. Statistical inference using the Central Limit Theorem and confidence intervals confirms that gender provides the strongest customer segmentation signal, while marital status contributes little practical value. These insights can help Walmart design more targeted, data-driven marketing strategies and improve promotional effectiveness.
